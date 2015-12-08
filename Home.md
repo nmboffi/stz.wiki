@@ -1,1 +1,1 @@
-Welcome to the stz wiki!
+## Background Information
