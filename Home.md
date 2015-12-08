@@ -1,1 +1,3 @@
-## Background Information
+## Authors and Project Info
+
+Welcome to the homepage of stz, a work-in-progress code for simulating bulk metallic glasses in parallel using an explicit solver. This code began as a final project for CS205 - a parallel programming Course at Harvard - and was worked on by Nicholas Boffi and Anna Whitney. The code is now maintained and is still being worked on by Nicholas Boffi, under the support of the [DOE Computational Science Graduate Fellowship](https://www.krellinst.org/csgf/) in the [Rycroft Group](http://people.seas.harvard.edu/~chr/).
